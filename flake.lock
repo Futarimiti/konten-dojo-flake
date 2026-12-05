@@ -57,11 +57,11 @@
     "konten-dojo": {
       "flake": false,
       "locked": {
-        "lastModified": 1796172180,
-        "narHash": "sha256-gqTWJmR8LYwxB/RXCmY+KoMnX1NrgDV4JOknRjNGoIs=",
+        "lastModified": 1796464567,
+        "narHash": "sha256-D2FFdGIhqCqSw4ypYmB9f+PQ72xjm2rkGSilXUJ2uLQ=",
         "owner": "iqichen",
         "repo": "konten-dojo",
-        "rev": "c2433527b7acb8ac261b3054a27b61921dfaf6a0",
+        "rev": "665f62c3ed17286f56830248b24a96c5e66882e4",
         "type": "github"
       },
       "original": {
@@ -180,11 +180,11 @@
     },
     "nixpkgs_2": {
       "locked": {
-        "lastModified": 1796216508,
-        "narHash": "sha256-e504r6QZ2BC3W5KqfuMpDXqnZoGbhKjV3U15Oo4cve0=",
+        "lastModified": 1796476718,
+        "narHash": "sha256-o6u+ftvTh8gZOjlBNRiuNQUhY326huYxTp71Shvc5VM=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "03d3454478dd228fa6fb0d99b878f48fa2155d8b",
+        "rev": "7fd8c070699fd12618a9eaacbd75c06cd1de8554",
         "type": "github"
       },
       "original": {

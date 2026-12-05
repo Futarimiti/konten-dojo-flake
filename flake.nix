@@ -99,7 +99,7 @@
                 inherit (inputs) modelWeight;
                 inherit python3 riichienv;
                 src = inputs.konten-dojo;
-                version = "1.7.0";
+                version = "3.3";
                 riichi = riichi';
               };
             };
